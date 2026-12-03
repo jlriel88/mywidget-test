@@ -1,7 +1,105 @@
+
+/* ==========================================
+   PTCB Candidate Request Center
+   Action Required MyList
+   ========================================== */
+
+/* 1. HIDE SEARCH AND FILTER AREA */
+
+/* Cobalt MyList search/filter wrapper */
+#RightSidebarLeftContentPlaceHolder_queryList_PageFilter {
+    display: none !important;
+}
+
+/* Additional search/filter selectors */
+#RightSidebarLeftContentPlaceHolder_queryList_PageFilter_ClearFix {
+    display: none !important;
+}
+
+/* 2. REQUEST CARDS */
+
 #RightSidebarLayout .post.medium {
-    background-color: #f0f7ff;
-    border: 2px solid #007c91;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+
+    background-color: #ffffff;
+    border: 1px solid #dce3ea;
     border-radius: 6px;
-    padding: 20px;
+    padding: 20px 24px;
     margin-bottom: 12px;
+    box-sizing: border-box;
+}
+
+/* 3. REQUEST DETAILS */
+
+#RightSidebarLayout .post.medium .medium-content {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    min-width: 0;
+}
+
+/* Request heading */
+#RightSidebarLayout .post.medium .meta {
+    color: #002b5c;
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+/* Candidate-facing message */
+#RightSidebarLayout .post.medium p {
+    color: #666666;
+    font-size: 14px;
+    line-height: 1.5;
+    margin: 0 0 10px;
+}
+
+/* 4. UPDATE REQUEST BUTTON */
+
+#RightSidebarLayout .post.medium a.button.color {
+    display: inline-block;
+    align-self: flex-end;
+    background-color: #002b5c;
+    color: #ffffff;
+    border-radius: 4px;
+    padding: 10px 16px;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+    white-space: nowrap;
+    margin-top: 8px;
+}
+
+/* 5. REMOVE SEPARATE DIVIDERS */
+
+#RightSidebarLeftContent .line {
+    display: none;
+}
+
+/* 6. MOBILE LAYOUT */
+
+@media (max-width: 600px) {
+
+    #RightSidebarLayout .post.medium {
+        padding: 16px;
+        gap: 12px;
+    }
+
+    #RightSidebarLayout .post.medium .meta {
+        font-size: 15px;
+    }
+
+    #RightSidebarLayout .post.medium p {
+        font-size: 13px;
+    }
+
+    #RightSidebarLayout .post.medium a.button.color {
+        align-self: stretch;
+        text-align: center;
+        width: 100%;
+        box-sizing: border-box;
+    }
 }
