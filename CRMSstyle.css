@@ -6,7 +6,7 @@
 /* 1. HIDE SEARCH AND FILTER AREA */
 
 /* MyList search/filter wrapper */
-##rightSidebarRightContent{
+#rightSidebarRightContent{
     display: none !important;
 }
 
