@@ -9,7 +9,9 @@
 #rightSidebarRightContent{
     display: none !important;
 }
-
+#RightSidebarLeftContentPlaceHolder_queryList_PageFilter_PageFilter{
+    display: none !important;
+}
 /* 2. REQUEST CARDS */
 
 #RightSidebarLayout .post.medium {
