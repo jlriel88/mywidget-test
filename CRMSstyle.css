@@ -1,12 +1,11 @@
 
-/* ==========================================
-   PTCB Candidate Request Center
+/*
    Action Required MyList
    ========================================== */
 
 /* 1. HIDE SEARCH AND FILTER AREA */
 
-/* Cobalt MyList search/filter wrapper */
+/* MyList search/filter wrapper */
 #RightSidebarLeftContentPlaceHolder_queryList_PageFilter {
     display: none !important;
 }
