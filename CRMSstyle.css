@@ -136,3 +136,6 @@
         box-sizing: border-box;
     }
 }
+.ptcb2026-widget-page__frame {
+    min-height: 0 !important;
+}
