@@ -79,7 +79,7 @@
 
 /* 5. REMOVE SEPARATE DIVIDERS */
 
-#RightSidebarLeftContent .line {
+#RightSidebarLeftContent .line .page title {
     display: none;
 }
 #line .page title{
