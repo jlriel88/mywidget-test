@@ -103,11 +103,8 @@
 }
 /* 5. REMOVE SEPARATE DIVIDERS */
 
-#RightSidebarLeftContent .line .page title {
-    display: none;
-}
-#line .page title{
-border-bottom: 1px solid #ffffff !important;
+#RightSidebarLayout .line {
+    display: none !important;
 }
 
 /* 6. MOBILE LAYOUT */
