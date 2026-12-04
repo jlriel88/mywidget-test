@@ -76,7 +76,22 @@
     background-color: #002b5c !important;
     color: #ffffff !important;
 }
-
+/* Request Title */
+#RightSidebarLayout .post.medium .meta h2 {
+    color: #002b5c !important;
+    font-size: 18px !important;
+    font-weight: 600 !important;
+    line-height: 1.4;
+    margin: 0 0 8px;
+}
+/* Add icon before request title */
+#RightSidebarLayout .post.medium .meta h2::before {
+    content: "\1F4C4";
+    display: inline-block;
+    font-size: 18px;
+    margin-right: 10px;
+    vertical-align: middle;
+}
 /* 5. REMOVE SEPARATE DIVIDERS */
 
 #RightSidebarLeftContent .line .page title {
