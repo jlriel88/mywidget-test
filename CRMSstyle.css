@@ -82,6 +82,9 @@
 #RightSidebarLeftContent .line {
     display: none;
 }
+#line{
+border-bottom: 1px solid #fffff;
+}
 
 /* 6. MOBILE LAYOUT */
 
