@@ -136,6 +136,6 @@
         box-sizing: border-box;
     }
 }
-.ptcb2026-widget-page__frame {
+# ptcb2026-widget-page__content ptcb2026-widget-page__content--embedded .ptcb2026-widget-page__frame {
     min-height: 0 !important;
 }
