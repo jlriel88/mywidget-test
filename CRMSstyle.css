@@ -85,13 +85,13 @@
     margin: 0 0 8px;
 }
 /* Add icon before request title */
+/* Add icon before request title */
 #RightSidebarLayout .post.medium .meta h2::before {
-    content: "\f15c";
-    font-family: "Font Awesome 5 Free";
-    font-weight: 900;
-    font-size: 18px;
-    color: #007c91;
+    content: "\1F4C4";
+    display: inline-block;
+    font-size: 22px;
     margin-right: 10px;
+    vertical-align: middle;
 }
 /* 5. REMOVE SEPARATE DIVIDERS */
 
