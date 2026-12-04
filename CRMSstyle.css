@@ -63,7 +63,7 @@
     border: 1px solid #002b5c !important;
     border-radius: 0px;
     padding: 10px 16px;
-    font-size: 30px;
+    font-size: 18px;
     font-weight: 700;
     text-decoration: none;
     white-space: nowrap;
@@ -71,6 +71,7 @@
     box-shadow: none;
    font-family: "Open Sans Condensed", sans-serif;
     font-style: normal;
+   padding: 9px 16px !important;
 }
 
 /* Hover */
@@ -87,7 +88,9 @@
     margin: 0 0 8px;
    font-family: "Open Sans Condensed", sans-serif;
 }
-
+#RightSidebarLayout .post.medium {
+    border-left: 3px solid #E99413;
+}
 /* Add icon before request title */
 
 #RightSidebarLayout .post.medium .meta h2::before {
