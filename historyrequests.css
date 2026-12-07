@@ -8,18 +8,14 @@
 }
 /* REQUEST CARDS */
 
-#RightSidebarLayout .post.medium {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 24px;
 
+#RightSidebarLayout .post.medium {
     background-color: #ffffff;
     border: 1px solid #dce3ea;
-    border-radius: 0px;
+    border-left: 3px solid #23845b;
+    border-radius: 4px;
     padding: 20px 24px;
     margin-bottom: 12px;
-    box-sizing: border-box;
 }
 
 /* REQUEST DETAILS */
@@ -72,16 +68,6 @@
     background-color: #fff !important;
     color: #002b5c !important;
 }
-/*Title */
-#RightSidebarLayout .post.medium {
-    background-color: #ffffff;
-    border: 1px solid #dce3ea;
-    border-left: 3px solid #23845b;
-    border-radius: 4px;
-    padding: 20px 24px;
-    margin-bottom: 12px;
-}
-
 #RightSidebarLayout .post.medium {
     border-left: 3px solid #E99413;
 }
