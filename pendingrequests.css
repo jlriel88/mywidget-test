@@ -114,12 +114,12 @@
 /* Empty State */
 
 #RightSidebarLayout:not(:has(.post.medium))::after {
-    content: "You have no pending requests at this time.";
+    content: "You have no requests currently being processed.";
     display: block;
     padding: 20px;
     background: #f8fafc;
     border: 1px solid #dce3ea;
-    border-left: 3px solid #e99413;
+    border-left: 3px solid #337ab7;
     color: #475569;
     font-size: 14px;
     line-height: 1.6;
