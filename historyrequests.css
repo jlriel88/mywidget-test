@@ -1,14 +1,13 @@
-
-
-#rightSidebarRightContent{
+/* Hide unused sidebar and search/filter panel */
+#rightSidebarRightContent {
     display: none !important;
 }
-#RightSidebarLeftContentPlaceHolder_queryList_PageFilter_PageFilter{
+
+#RightSidebarLeftContentPlaceHolder_queryList_PageFilter_PageFilter {
     display: none !important;
 }
-/* REQUEST CARDS */
 
-
+/* Request cards */
 #RightSidebarLayout .post.medium {
     background-color: #ffffff;
     border: 1px solid #dce3ea;
@@ -16,10 +15,10 @@
     border-radius: 4px;
     padding: 20px 24px;
     margin-bottom: 12px;
+    box-sizing: border-box;
 }
 
-/* REQUEST DETAILS */
-
+/* Request details */
 #RightSidebarLayout .post.medium .medium-content {
     display: flex;
     flex-direction: column;
@@ -27,14 +26,16 @@
     min-width: 0;
 }
 
-/* heading */
-#RightSidebarLayout .post.medium .meta {
+/* Request title */
+#RightSidebarLayout .post.medium .meta h2 {
     color: #002b5c !important;
     font-size: 18px !important;
     font-weight: 600 !important;
+    line-height: 1.4;
+    margin: 0 0 8px;
 }
 
-/*message */
+/* Candidate-facing message */
 #RightSidebarLayout .post.medium p {
     color: #666666;
     font-size: 14px;
@@ -42,37 +43,31 @@
     margin: 0 0 10px;
 }
 
-/* BUTTON */
-
+/* Native MyList action button: retained until view-only behavior is configured */
 #RightSidebarLayout .post.medium a.button.color {
     display: inline-block;
     align-self: flex-end;
-    background-color: #002c5c !important;
+    background-color: #002b5c !important;
     color: #ffffff !important;
     border: 1px solid #002b5c !important;
-    border-radius: 0px;
-    padding: 10px 16px;
+    border-radius: 0;
+    padding: 9px 16px !important;
     font-size: 18px;
     font-weight: 700;
+    font-family: "Open Sans Condensed", sans-serif;
+    font-style: normal;
     text-decoration: none;
     white-space: nowrap;
     margin-top: 8px;
     box-shadow: none;
-   font-family: "Open Sans Condensed", sans-serif;
-    font-style: normal;
-   padding: 9px 16px !important;
 }
-
 
 #RightSidebarLayout .post.medium a.button.color:hover {
-    background-color: #fff !important;
+    background-color: #ffffff !important;
     color: #002b5c !important;
 }
-#RightSidebarLayout .post.medium {
-    border-left: 3px solid #E99413;
-}
-/* icon*/
 
+/* Neutral green document icon: suitable for any closed request outcome */
 #RightSidebarLayout .post.medium .meta h2::before {
     content: "";
     display: inline-block;
@@ -80,30 +75,26 @@
     height: 20px;
     margin-right: 10px;
     vertical-align: -4px;
-
-    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2323845B' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z'/%3E%3Cpolyline points='14 2 14 8 20 8'/%3E%3Cpath d='m9 15 2 2 4-4'/%3E%3C/svg%3E");
-
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2323845B' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z'/%3E%3Cpolyline points='14 2 14 8 20 8'/%3E%3Cline x1='8' y1='13' x2='16' y2='13'/%3E%3Cline x1='8' y1='17' x2='16' y2='17'/%3E%3C/svg%3E");
     background-repeat: no-repeat;
     background-position: center;
     background-size: contain;
 }
-/* 5. REMOVE DIVIDERS */
 
+/* Remove native separators */
 #RightSidebarLayout .line {
     display: none !important;
 }
 
-/* 6. MOBILE LAYOUT */
-
+/* Mobile layout */
 @media (max-width: 600px) {
-
     #RightSidebarLayout .post.medium {
         padding: 16px;
         gap: 12px;
     }
 
-    #RightSidebarLayout .post.medium .meta {
-        font-size: 15px;
+    #RightSidebarLayout .post.medium .meta h2 {
+        font-size: 15px !important;
     }
 
     #RightSidebarLayout .post.medium p {
