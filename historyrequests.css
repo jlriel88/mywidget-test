@@ -85,7 +85,18 @@
 #RightSidebarLayout .line {
     display: none !important;
 }
-
+#RightSidebarLayout:not(:has(.post.medium))::after {
+    content: "No request history to display.";
+    display: block;
+    padding: 20px;
+    background: #f8fafc;
+    border: 1px solid #dce3ea;
+    border-left: 3px solid #e99413;
+    color: #475569;
+    font-size: 14px;
+    line-height: 1.6;
+    box-sizing: border-box;
+}
 /* Mobile layout */
 @media (max-width: 600px) {
     #RightSidebarLayout .post.medium {
