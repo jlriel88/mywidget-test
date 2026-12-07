@@ -114,7 +114,7 @@
 /* Empty State */
 
 #RightSidebarLayout:not(:has(.post.medium))::after {
-    content: "You have no requests pending requests at this time.";
+    content: "You have no pending requests at this time.";
     display: block;
     padding: 20px;
     background: #f8fafc;
