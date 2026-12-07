@@ -112,6 +112,7 @@
     display: none !important;
 }
 
+
 #RightSidebarLayout:not(:has(.post.medium))::after {
     content: "You have no requests requiring action at this time.";
     display: block;
